@@ -3,6 +3,8 @@
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..');
 const { LANGS, COPY, STR } = require('./data.json');
+const PLAY = 'https://play.google.com/store/apps/details?id=com.blokido.game';
+const playUrl = l => `${PLAY}&hl=${l}`;
 // The game ships policy texts in tr/en only; legal.json adds the other 14 languages
 const LEGAL = require('./legal.json');
 for (const [l, t] of Object.entries(LEGAL)) Object.assign(STR[l], t);
@@ -54,7 +56,7 @@ function stores(l) {
   const soon = esc(COPY[l].soon);
   return `<div class="stores">
       <span class="store" aria-label="App Store – ${soon}">${storeIcons.ios}<span><small>${soon}</small><b>App Store</b></span></span>
-      <span class="store" aria-label="Google Play – ${soon}">${storeIcons.play}<span><small>${soon}</small><b>Google Play</b></span></span>
+      <a class="store" href="${playUrl(l)}" target="_blank" rel="noopener" aria-label="Google Play – ${esc(COPY[l].getOn)}">${storeIcons.play}<span><small>${esc(COPY[l].getOn)}</small><b>Google Play</b></span></a>
     </div>`;
 }
 
@@ -151,7 +153,7 @@ var ls=navigator.languages||[navigator.language||''];for(var i=0;i<ls.length;i++
     </nav>`;
 
   return head(l, { title: c.title, desc: c.desc, canonical: BASE + dir(l), alternates, og: l }) + redirect + `
-<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'MobileApplication', name: 'Blokido', operatingSystem: 'Android, iOS', applicationCategory: 'GameApplication', description: c.desc, inLanguage: l, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } })}</script>
+<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'MobileApplication', name: 'Blokido', operatingSystem: 'Android, iOS', applicationCategory: 'GameApplication', description: c.desc, inLanguage: l, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, downloadUrl: PLAY, installUrl: PLAY })}</script>
 </head>
 <body>
 ${topbar(l, 'home', nav)}
@@ -164,7 +166,7 @@ ${topbar(l, 'home', nav)}
         <h1><span class="gold">${esc(s.tagline)}</span><br>${esc(c.sub)}</h1>
         <p class="lead">${esc(c.hero)}</p>
         <div class="cta">
-          <a class="btn btn-primary" href="#download">${icon.play}${esc(c.soon)}</a>
+          <a class="btn btn-primary" href="${playUrl(l)}" target="_blank" rel="noopener">${icon.play}${esc(c.play)}</a>
           <a class="btn btn-ghost" href="#how">${esc(s.how)}</a>
         </div>
         <div class="pills">
@@ -238,7 +240,7 @@ ${topbar(l, 'home', nav)}
     <div class="wrap">
       <div class="card final reveal">
         <img class="icon" src="${u}assets/img/icon-192.png" alt="Blokido" width="96" height="96" loading="lazy">
-        <h2>${esc(c.soonTitle)}</h2>
+        <h2>${esc(c.nowTitle)}</h2>
         <p>${esc(c.short)}</p>
         ${stores(l)}
       </div>

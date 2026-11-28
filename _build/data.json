@@ -131,7 +131,10 @@
      "Hangi dilleri destekliyor?",
      "Blokido 16 dilde oynanabilir: {langs}."
     ]
-   ]
+   ],
+   "getOn": "Hemen indir",
+   "play": "Ücretsiz indir",
+   "nowTitle": "Blokido Google Play'de!"
   },
   "ku": {
    "title": "Blokido – Lîstika Puzzle ya Blokan | Bi cih bike, biteqîne, bi ser keve",
@@ -182,7 +185,10 @@
      "Kîjan ziman hene?",
      "Blokido bi 16 zimanan tê lîstin: {langs}."
     ]
-   ]
+   ],
+   "getOn": "Niha daxe",
+   "play": "Belaş daxe",
+   "nowTitle": "Blokido li Google Play e!"
   },
   "en": {
    "title": "Blokido – Block Puzzle Game | Place It. Pop It. Win It!",
@@ -233,7 +239,10 @@
      "Which languages are supported?",
      "Blokido is available in 16 languages: {langs}."
     ]
-   ]
+   ],
+   "getOn": "Get it on",
+   "play": "Download free",
+   "nowTitle": "Blokido is out on Google Play!"
   },
   "de": {
    "title": "Blokido – Block-Puzzle-Spiel | Setzen, sprengen, siegen!",
@@ -284,7 +293,10 @@
      "Welche Sprachen gibt es?",
      "Blokido gibt es in 16 Sprachen: {langs}."
     ]
-   ]
+   ],
+   "getOn": "Jetzt bei",
+   "play": "Gratis laden",
+   "nowTitle": "Blokido ist jetzt bei Google Play!"
   },
   "zh": {
    "title": "Blokido – 方块消除益智游戏 | 摆一摆，消一消，赢到底！",
@@ -335,7 +347,10 @@
      "支持哪些语言？",
      "Blokido 支持 16 种语言：{langs}。"
     ]
-   ]
+   ],
+   "getOn": "立即下载",
+   "play": "免费下载",
+   "nowTitle": "Blokido 已登陆 Google Play！"
   },
   "hi": {
    "title": "Blokido – ब्लॉक पज़ल गेम | रखो, उड़ाओ, जीतो!",
@@ -386,7 +401,10 @@
      "कौन-सी भाषाएँ हैं?",
      "Blokido 16 भाषाओं में उपलब्ध है: {langs}।"
     ]
-   ]
+   ],
+   "getOn": "अभी पाएं",
+   "play": "मुफ़्त डाउनलोड करें",
+   "nowTitle": "Blokido अब Google Play पर है!"
   },
   "ta": {
    "title": "Blokido – பிளாக் புதிர் விளையாட்டு | வை, வெடி, வெல்!",
@@ -437,7 +455,10 @@
      "எந்த மொழிகள் உள்ளன?",
      "Blokido 16 மொழிகளில் கிடைக்கிறது: {langs}."
     ]
-   ]
+   ],
+   "getOn": "இப்போது பெறுக",
+   "play": "இலவசமாக பதிவிறக்குக",
+   "nowTitle": "Blokido இப்போது Google Play-இல்!"
   },
   "es": {
    "title": "Blokido – Juego de puzle de bloques | ¡Coloca, explota y gana!",
@@ -488,7 +509,10 @@
      "¿En qué idiomas está?",
      "Blokido está disponible en 16 idiomas: {langs}."
     ]
-   ]
+   ],
+   "getOn": "Disponible en",
+   "play": "Descargar gratis",
+   "nowTitle": "¡Blokido ya está en Google Play!"
   },
   "ar": {
    "title": "Blokido – لعبة ألغاز المكعبات | ضع، فجّر، واربح!",
@@ -539,7 +563,10 @@
      "ما اللغات المتاحة؟",
      "تتوفر Blokido بـ16 لغة: {langs}."
     ]
-   ]
+   ],
+   "getOn": "احصل عليه من",
+   "play": "حمّل مجانًا",
+   "nowTitle": "Blokido متاح الآن على Google Play!"
   },
   "fa": {
    "title": "Blokido – بازی پازل بلوکی | بچین، بترکان، ببر!",
@@ -590,7 +617,10 @@
      "از چه زبان‌هایی پشتیبانی می‌کند؟",
      "Blokido به ۱۶ زبان در دسترس است: {langs}."
     ]
-   ]
+   ],
+   "getOn": "دریافت از",
+   "play": "دانلود رایگان",
+   "nowTitle": "Blokido اکنون در Google Play است!"
   },
   "fr": {
    "title": "Blokido – Jeu de puzzle de blocs | Placez, explosez, gagnez !",
@@ -641,7 +671,10 @@
      "Quelles langues sont disponibles ?",
      "Blokido est disponible en 16 langues : {langs}."
     ]
-   ]
+   ],
+   "getOn": "Disponible sur",
+   "play": "Télécharger gratuitement",
+   "nowTitle": "Blokido est disponible sur Google Play !"
   },
   "it": {
    "title": "Blokido – Gioco di puzzle a blocchi | Piazza, fai esplodere, vinci!",
@@ -692,7 +725,10 @@
      "Quali lingue sono supportate?",
      "Blokido è disponibile in 16 lingue: {langs}."
     ]
-   ]
+   ],
+   "getOn": "Disponibile su",
+   "play": "Scarica gratis",
+   "nowTitle": "Blokido è su Google Play!"
   },
   "bn": {
    "title": "Blokido – ব্লক পাজল গেম | বসাও, ফাটাও, জেতো!",
@@ -743,7 +779,10 @@
      "কোন কোন ভাষা আছে?",
      "Blokido ১৬টি ভাষায় পাওয়া যায়: {langs}।"
     ]
-   ]
+   ],
+   "getOn": "এখনই পান",
+   "play": "বিনামূল্যে ডাউনলোড",
+   "nowTitle": "Blokido এখন Google Play-তে!"
   },
   "pt": {
    "title": "Blokido – Jogo de quebra-cabeça de blocos | Encaixe, estoure e vença!",
@@ -794,7 +833,10 @@
      "Quais idiomas são suportados?",
      "Blokido está disponível em 16 idiomas: {langs}."
     ]
-   ]
+   ],
+   "getOn": "Disponível no",
+   "play": "Baixar grátis",
+   "nowTitle": "Blokido já está no Google Play!"
   },
   "id": {
    "title": "Blokido – Game Puzzle Balok | Taruh, ledakkan, menang!",
@@ -845,7 +887,10 @@
      "Bahasa apa saja yang tersedia?",
      "Blokido tersedia dalam 16 bahasa: {langs}."
     ]
-   ]
+   ],
+   "getOn": "Dapatkan di",
+   "play": "Unduh gratis",
+   "nowTitle": "Blokido kini ada di Google Play!"
   },
   "ru": {
    "title": "Blokido – головоломка с блоками | Ставь, взрывай, побеждай!",
@@ -896,7 +941,10 @@
      "Какие языки поддерживаются?",
      "Blokido доступна на 16 языках: {langs}."
     ]
-   ]
+   ],
+   "getOn": "Доступно в",
+   "play": "Скачать бесплатно",
+   "nowTitle": "Blokido уже в Google Play!"
   }
  },
  "STR": {
